@@ -75,8 +75,6 @@ footer {
   margin-top: 50px;
 }
 
-.link-nav{
-    color:rgb(0, 132, 255);
-    font-size:15px;
-    border:2px solid rgb(0, 132, 255)
+main a{
+    color:#85e7ff;
 }
